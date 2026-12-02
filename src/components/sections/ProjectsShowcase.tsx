@@ -289,7 +289,7 @@ export function ProjectsShowcase() {
       aria-roledescription="carousel"
       tabIndex={0}
       onKeyDown={handleKeyDown}
-      className="relative z-10 -mt-10 bg-[#090c0c] pt-16 pb-16 text-[var(--ink-light)] outline-none sm:-mt-12 sm:pt-20 lg:pt-0 lg:pb-10"
+      className="relative z-10 -mt-10 bg-[var(--bg-showcase)] pt-16 pb-16 text-[var(--ink-light)] outline-none sm:-mt-12 sm:pt-20 lg:pt-0 lg:pb-10"
     >
       {/* ── Pinned Stage Container (Fits 100% inside >=768px desktop height) ── */}
       <div
@@ -374,7 +374,7 @@ export function ProjectsShowcase() {
                     className="flex h-full w-full flex-col justify-between p-5 sm:p-7"
                     style={{
                       backgroundImage:
-                        "radial-gradient(circle at 75% 25%, rgba(139,224,197,0.12) 0%, rgba(12,17,17,0.98) 65%)",
+                        "radial-gradient(circle at 75% 25%, var(--bg-hero-radial) 0%, var(--bg-card) 65%)",
                     }}
                   >
                     <div className="flex items-center justify-between gap-2 font-tech-mono text-[10px] uppercase tracking-[0.14em] text-[var(--accent-mint)]">
@@ -636,8 +636,8 @@ export function ProjectsShowcase() {
                   onClick={() => goToProject(idx)}
                   className={`group relative flex min-w-0 flex-col justify-between rounded-2xl border px-2.5 py-2 text-left transition-all duration-300 ease-[var(--ease-master)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--accent-mint)] ${
                     selected
-                      ? "z-10 scale-[1.03] border-[var(--accent-mint)]/80 bg-[#121f1c] shadow-[0_0_26px_-8px_rgba(139,224,197,0.5)]"
-                      : "border-[var(--hairline-dark)] bg-[#0b100f] opacity-65 hover:border-[var(--hairline-dark-strong)] hover:opacity-95"
+                      ? "z-10 scale-[1.03] border-[var(--accent-mint)]/80 bg-[var(--bg-card-elevated)] shadow-[0_0_26px_-8px_var(--accent-glow-rgba)]"
+                      : "border-[var(--hairline-dark)] bg-[var(--bg-card)] opacity-65 hover:border-[var(--hairline-dark-strong)] hover:opacity-95"
                   }`}
                 >
                   {/* Top Active Accent Bar */}

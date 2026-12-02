@@ -9,6 +9,7 @@ import {
 } from "next/font/google";
 import "./globals.css";
 import { SmoothScrollProvider } from "@/components/motion/SmoothScrollProvider";
+import { PaletteProvider } from "@/components/chrome/PaletteProvider";
 import { Navbar } from "@/components/chrome/Navbar";
 import { getConfiguredSiteUrl, getMetadataBaseUrl } from "@/lib/site";
 
@@ -57,6 +58,12 @@ const caveat = Caveat({
 
 const configuredSiteUrl = getConfiguredSiteUrl();
 
+/**
+ * Early synchronous theme boot script preventing FOUC across reloads/routes.
+ * Defaults to `warm-editorial` on every fresh browser session (`sessionStorage`).
+ */
+const PALETTE_BOOT_SCRIPT = `(function(){var d="warm-editorial";try{var p=new URLSearchParams(window.location.search).get("palette");if(p==="warm-editorial"||p==="obsidian-mint"||p==="aubergine-pearl"){document.documentElement.dataset.palette=p;try{window.sessionStorage.setItem("portfolio_theme_palette",p);}catch(e){}return;}var s=window.sessionStorage.getItem("portfolio_theme_palette");if(s==="warm-editorial"||s==="obsidian-mint"||s==="aubergine-pearl"){document.documentElement.dataset.palette=s;return;}}catch(e){}document.documentElement.dataset.palette=d;})();`;
+
 export const metadata: Metadata = {
   metadataBase: getMetadataBaseUrl(),
   title: "Portfolio — Chandradeep Saxena | Full-Stack & AI Systems Engineer",
@@ -101,15 +108,20 @@ export default function RootLayout({
   ].join(" ");
 
   return (
-    <html lang="en" className={fontVariables}>
+    <html lang="en" className={fontVariables} suppressHydrationWarning>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: PALETTE_BOOT_SCRIPT }} />
+      </head>
       <body className="min-h-screen antialiased selection:bg-[var(--accent-mint)] selection:text-[var(--ink-dark)]">
         <a href="#main-content" className="skip-link">
           Skip to main content
         </a>
-        <SmoothScrollProvider>
-          <Navbar />
-          <div id="main-content">{children}</div>
-        </SmoothScrollProvider>
+        <PaletteProvider>
+          <SmoothScrollProvider>
+            <Navbar />
+            <div id="main-content">{children}</div>
+          </SmoothScrollProvider>
+        </PaletteProvider>
       </body>
     </html>
   );

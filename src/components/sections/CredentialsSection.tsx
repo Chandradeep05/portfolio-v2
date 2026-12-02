@@ -129,7 +129,7 @@ export function CredentialsSection() {
       ref={sectionRef}
       id="credentials"
       aria-label="Credentials exhibition gallery"
-      className="relative z-10 border-t border-[var(--hairline-dark)] bg-[#070a09] px-5 py-20 text-[var(--ink-light)] sm:px-8 lg:py-28"
+      className="relative z-10 border-t border-[var(--hairline-dark)] bg-[var(--bg-credentials)] px-5 py-20 text-[var(--ink-light)] sm:px-8 lg:py-28"
     >
       <div className="mx-auto max-w-[var(--max-width)]">
         {/* ── Section Eyebrow ── */}
@@ -188,7 +188,7 @@ export function CredentialsSection() {
                 />
 
                 {/* Top Corner Index Marker */}
-                <div className="pointer-events-none absolute top-3 left-3 inline-flex items-center gap-1.5 rounded-full border border-[var(--hairline-dark-strong)] bg-[#070a09]/92 px-3 py-1 font-tech-mono text-[10px] uppercase tracking-[0.14em] text-[var(--accent-gold)]">
+                <div className="pointer-events-none absolute top-3 left-3 inline-flex items-center gap-1.5 rounded-full border border-[var(--hairline-dark-strong)] bg-[var(--bg-card)]/92 px-3 py-1 font-tech-mono text-[10px] uppercase tracking-[0.14em] text-[var(--accent-gold)]">
                   <span>Artifact 0{activeIndex + 1}</span>
                 </div>
               </div>
@@ -267,15 +267,15 @@ export function CredentialsSection() {
                     onClick={() => selectCredential(idx)}
                     className={`group flex w-full items-center gap-3.5 px-2.5 py-3.5 text-left transition-all duration-300 ease-[var(--ease-master)] focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-[var(--accent-mint)] sm:gap-4 sm:px-3.5 ${
                       selected
-                        ? "border-l-2 border-l-[var(--accent-mint)] bg-[#0f1816]"
-                        : "border-l-2 border-l-transparent hover:border-l-[var(--hairline-dark-strong)] hover:bg-[#0b1110]"
+                        ? "border-l-2 border-l-[var(--accent-mint)] bg-[var(--bg-card-elevated)]"
+                        : "border-l-2 border-l-transparent hover:border-l-[var(--hairline-dark-strong)] hover:bg-[var(--bg-card)]"
                     }`}
                   >
                     {/* Crisp Miniature Certificate Plate */}
                     <div
-                      className={`relative h-14 w-20 shrink-0 overflow-hidden rounded-lg border bg-[#040606] transition-transform duration-300 ease-[var(--ease-master)] sm:h-16 sm:w-24 ${
+                      className={`relative h-14 w-20 shrink-0 overflow-hidden rounded-lg border bg-[var(--bg-media-well)] transition-transform duration-300 ease-[var(--ease-master)] sm:h-16 sm:w-24 ${
                         selected
-                          ? "scale-[1.03] border-[var(--accent-mint)]/60 shadow-[0_0_18px_-6px_rgba(139,224,197,0.45)]"
+                          ? "scale-[1.03] border-[var(--accent-mint)]/60 shadow-[0_0_18px_-6px_var(--accent-glow-rgba)]"
                           : "border-[var(--hairline-dark)] group-hover:scale-[1.02]"
                       }`}
                     >

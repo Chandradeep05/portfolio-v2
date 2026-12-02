@@ -150,6 +150,57 @@ body {
   animation: orbitalSpin 28s linear infinite;
 }
 
+/* ── Global Palette Surface Harmonization (Overrides legacy slate-green hex surfaces on non-Obsidian themes) ── */
+:root[data-palette]:not([data-palette="obsidian-mint"]) :is(
+  .bg-\[\#0b1010\],
+  .bg-\[\#0d1312\],
+  .bg-\[\#0d1211\],
+  .bg-\[\#0b1211\],
+  .bg-\[\#0b1110\],
+  .bg-\[\#0a1211\],
+  .bg-\[\#0a0f0e\],
+  .bg-\[\#0b100f\],
+  .bg-\[\#090c0c\],
+  .bg-\[\#070a09\],
+  .bg-\[\#070b0a\],
+  .bg-\[\#0c1110\],
+  .bg-\[\#0a100f\]
+) {
+  background-color: var(--bg-card);
+}
+
+:root[data-palette]:not([data-palette="obsidian-mint"]) :is(
+  .bg-\[\#0f1615\],
+  .bg-\[\#0f1514\],
+  .bg-\[\#101817\],
+  .bg-\[\#101816\],
+  .bg-\[\#101716\],
+  .bg-\[\#131b19\],
+  .bg-\[\#131918\],
+  .bg-\[\#141c1a\],
+  .bg-\[\#111918\],
+  .bg-\[\#0e1a18\],
+  .bg-\[\#0f1917\],
+  .bg-\[\#0e1413\],
+  .bg-\[\#121a19\],
+  .bg-\[\#182220\],
+  .bg-\[\#192623\],
+  .bg-\[\#0d1413\],
+  .bg-\[\#0d1514\]
+) {
+  background-color: var(--bg-card-elevated);
+}
+
+:root[data-palette]:not([data-palette="obsidian-mint"]) :is(
+  .bg-\[\#060908\],
+  .bg-\[\#040606\],
+  .bg-\[\#050807\],
+  .bg-\[\#070a0a\],
+  .bg-\[\#070909\]
+) {
+  background-color: var(--bg-media-well);
+}
+
 /* ── Reduced Motion Safeguards ── */
 @media (prefers-reduced-motion: reduce) {
   .orbital-spin {

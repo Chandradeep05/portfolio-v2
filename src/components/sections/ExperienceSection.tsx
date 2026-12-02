@@ -34,10 +34,10 @@ const FOCUS_FILTERS: { id: TrackFilter; label: string; count: string }[] = [
 
 /**
  * Editorial 4-card Experience & Leadership section pairing:
- * 01. IIC-GTBIT — Student Vice President · Management & Outreach (leadership aesthetic)
- * 02. IIC-GTBIT — Website Backend Development + DocEngine (engineering aesthetic)
- * 03. FlyRank AI — Back-End AI Engineering Intern
- * 04. SupanovaLabs — Builder Intern
+ * 01. SupanovaLabs — Builder Intern
+ * 02. IIC-GTBIT — Management & Outreach / Student Vice President (leadership aesthetic)
+ * 03. IIC-GTBIT — Website Backend Development + DocEngine (engineering aesthetic)
+ * 04. FlyRank — AI Backend Engineering Intern
  */
 export function ExperienceSection() {
   const sectionRef = useRef<HTMLElement>(null);
@@ -144,8 +144,8 @@ export function ExperienceSection() {
                   onClick={() => setActiveTrack(filter.id)}
                   className={`inline-flex items-center gap-1.5 rounded-full border px-3 py-1.5 font-tech-mono text-[10px] uppercase tracking-[0.11em] transition-colors duration-300 ease-[var(--ease-master)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--accent-mint)] ${
                     selected
-                      ? "border-transparent bg-[var(--accent-mint)] font-semibold text-[var(--ink-dark)]"
-                      : "border-[var(--hairline-dark)] bg-[#0c1110] text-[var(--ink-light-soft)] hover:border-[var(--hairline-dark-strong)] hover:text-[var(--ink-light)]"
+                      ? "border-transparent bg-[var(--btn-primary-bg)] font-semibold text-[var(--btn-primary-ink)]"
+                      : "border-[var(--hairline-dark)] bg-[var(--bg-card)] text-[var(--ink-light-soft)] hover:border-[var(--hairline-dark-strong)] hover:text-[var(--ink-light)]"
                   }`}
                 >
                   <span>{filter.label}</span>
@@ -171,7 +171,7 @@ export function ExperienceSection() {
               return (
                 <article
                   key={card.id}
-                  className={`exp-editorial-card flex min-w-0 flex-col justify-between rounded-[28px] border border-[var(--accent-gold)]/30 bg-[#12100b] p-6 transition-opacity duration-300 sm:p-8 lg:col-span-6 ${
+                  className={`exp-editorial-card flex min-w-0 flex-col justify-between rounded-[28px] border border-[var(--accent-gold)]/30 bg-[var(--bg-card-lead)] p-6 transition-opacity duration-300 sm:p-8 lg:col-span-6 ${
                     dimmed ? "opacity-40" : "opacity-100"
                   }`}
                 >
@@ -197,7 +197,7 @@ export function ExperienceSection() {
 
                     {/* Multi-step Progression Indicator */}
                     {card.progression && card.progression.length >= 2 && (
-                      <div className="mt-5 rounded-2xl border border-[var(--accent-gold)]/25 bg-[#18140d] p-4">
+                      <div className="mt-5 rounded-2xl border border-[var(--accent-gold)]/25 bg-[var(--bg-card-lead-inner)] p-4">
                         <div className="font-tech-mono text-[9.5px] uppercase tracking-[0.14em] text-[var(--accent-gold)]">
                           Institutional Progression
                         </div>
@@ -285,7 +285,7 @@ export function ExperienceSection() {
                           }`}
                         >
                           <div className="overflow-hidden">
-                            <ul className="mt-3 space-y-2 rounded-xl border border-[var(--accent-gold)]/20 bg-[#17130b] p-3.5 text-xs leading-relaxed text-[var(--ink-light-soft)]">
+                            <ul className="mt-3 space-y-2 rounded-xl border border-[var(--accent-gold)]/20 bg-[var(--bg-card-lead-inner)] p-3.5 text-xs leading-relaxed text-[var(--ink-light-soft)]">
                               {card.structuredContributions.map((item) => (
                                 <li key={item.title} className="flex items-start gap-2">
                                   <span
@@ -476,7 +476,7 @@ export function ExperienceSection() {
                         {card.organization}
                       </span>
                       {card.confidentialityNote && (
-                        <span className="rounded-full border border-[var(--hairline-dark)] bg-[#131918] px-2.5 py-0.5 font-tech-mono text-[9.5px] uppercase tracking-[0.08em] text-[var(--accent-gold)]">
+                        <span className="rounded-full border border-[var(--hairline-dark)] bg-[var(--bg-card-elevated)] px-2.5 py-0.5 font-tech-mono text-[9.5px] uppercase tracking-[0.08em] text-[var(--accent-gold)]">
                           {card.confidentialityNote}
                         </span>
                       )}
@@ -599,7 +599,7 @@ export function ExperienceSection() {
                       {card.caseStudyId && isProjectFeatured(card.caseStudyId) ? (
                         <Link
                           href={getProjectRoute(card.caseStudyId)}
-                          className="inline-flex items-center gap-1 rounded-full bg-[var(--accent-mint)] px-3.5 py-1.5 font-semibold text-[var(--ink-dark)] transition-transform hover:scale-[1.02] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--accent-mint)]"
+                          className="inline-flex items-center gap-1 rounded-full bg-[var(--btn-primary-bg)] px-3.5 py-1.5 font-semibold text-[var(--btn-primary-ink)] transition-transform hover:scale-[1.02] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--accent-mint)]"
                         >
                           <span>Capstone Case Study</span>
                           <ArrowUpRight className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
@@ -609,7 +609,7 @@ export function ExperienceSection() {
                           href={getProjectById(card.caseStudyId).repositoryUrl}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="inline-flex items-center gap-1 rounded-full bg-[var(--accent-mint)] px-3.5 py-1.5 font-semibold text-[var(--ink-dark)] transition-transform hover:scale-[1.02] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--accent-mint)]"
+                          className="inline-flex items-center gap-1 rounded-full bg-[var(--btn-primary-bg)] px-3.5 py-1.5 font-semibold text-[var(--btn-primary-ink)] transition-transform hover:scale-[1.02] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--accent-mint)]"
                         >
                           <span>Capstone Repository</span>
                           <ArrowUpRight className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />

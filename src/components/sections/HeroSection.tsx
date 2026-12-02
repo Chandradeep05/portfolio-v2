@@ -60,11 +60,12 @@ export function HeroSection() {
       style={
         {
           "--hero-poster-surface": "var(--bg-obsidian)",
+          "--hero-poster-wordmark": "var(--poster-wordmark)",
           "--hero-poster-accent": "var(--accent-mint)",
           "--hero-poster-secondary": "var(--accent-gold)",
           "--hero-poster-ink": "var(--ink-light)",
           backgroundImage:
-            "radial-gradient(ellipse 68% 54% at 52% 44%, rgba(11, 33, 30, 0.78) 0%, rgba(7, 9, 9, 0.98) 72%)",
+            "radial-gradient(ellipse 68% 54% at 52% 44%, var(--bg-hero-radial) 0%, var(--bg-obsidian) 72%)",
         } as React.CSSProperties
       }
     >
@@ -106,10 +107,10 @@ export function HeroSection() {
             className="pointer-events-none relative z-10 flex w-full flex-col items-center select-none text-center uppercase"
             aria-hidden="true"
           >
-            <span className="font-poster-condensed block w-full text-[clamp(8.5rem,17.2vw,15rem)] leading-[0.79] tracking-[0.015em] text-[var(--hero-poster-accent)] opacity-90">
+            <span className="font-poster-condensed block w-full text-[clamp(8.5rem,17.2vw,15rem)] leading-[0.79] tracking-[0.015em] text-[var(--hero-poster-wordmark)] opacity-90">
               SOFTWARE
             </span>
-            <span className="font-poster-condensed mt-1 block w-full text-[clamp(7.8rem,15.8vw,13.8rem)] leading-[0.79] tracking-[0.015em] text-[var(--hero-poster-accent)] opacity-90">
+            <span className="font-poster-condensed mt-1 block w-full text-[clamp(7.8rem,15.8vw,13.8rem)] leading-[0.79] tracking-[0.015em] text-[var(--hero-poster-wordmark)] opacity-90">
               DEVELOPER
             </span>
           </div>
@@ -131,7 +132,7 @@ export function HeroSection() {
                 Chandradeep Saxena · Software Developer
               </div>
 
-              <p className="mt-2.5 max-w-[300px] rounded-xl bg-[#070909]/80 px-3 py-2 text-xs leading-[1.62] text-[var(--ink-light)] backdrop-blur-[3px] xl:text-[13px]">
+              <p className="mt-2.5 max-w-[300px] rounded-xl bg-[var(--bg-obsidian)]/80 px-3 py-2 text-xs leading-[1.62] text-[var(--ink-light)] backdrop-blur-[3px] xl:text-[13px]">
                 I design and build verifiable AI runtimes, financial intelligence platforms, and
                 concurrency-safe backend systems.
               </p>
@@ -148,7 +149,7 @@ export function HeroSection() {
                   label="ARTH Study"
                   href="/arth"
                   variant="outline-light"
-                  className="bg-[#070909]/85 px-4 py-2.5"
+                  className="bg-[var(--bg-obsidian)]/85 px-4 py-2.5"
                 />
               </div>
             </div>
@@ -180,12 +181,12 @@ export function HeroSection() {
             <div className="relative z-30 col-span-4 flex flex-col items-end justify-end pb-5 text-right">
               <div className="mb-6 flex flex-col items-end gap-3">
                 <OrbitalSeal className="shrink-0" />
-                <p className="max-w-[215px] rounded-xl bg-[#070909]/78 px-3 py-2 text-xs leading-relaxed text-[var(--ink-light)] backdrop-blur-[2px]">
+                <p className="max-w-[215px] rounded-xl bg-[var(--bg-obsidian)]/78 px-3 py-2 text-xs leading-relaxed text-[var(--ink-light)] backdrop-blur-[2px]">
                   Turning complex architectural ideas into measurable, verifiable systems.
                 </p>
               </div>
 
-              <div className="w-full max-w-[235px] divide-y divide-[var(--hairline-dark)] rounded-xl border-t border-b border-[var(--hairline-dark)] bg-[#070909]/82 px-3.5 py-1 backdrop-blur-[3px]">
+              <div className="w-full max-w-[235px] divide-y divide-[var(--hairline-dark)] rounded-xl border-t border-b border-[var(--hairline-dark)] bg-[var(--bg-obsidian)]/82 px-3.5 py-1 backdrop-blur-[3px]">
                 <div className="flex items-center justify-between gap-3 py-2">
                   <span className="font-poster-condensed text-2xl leading-none text-[var(--hero-poster-accent)]">
                     0{FEATURED_PROJECTS.length}
@@ -225,10 +226,10 @@ export function HeroSection() {
               className="pointer-events-none relative z-10 w-full select-none text-center uppercase"
               aria-hidden="true"
             >
-              <span className="font-poster-condensed block text-[clamp(3.35rem,17vw,7rem)] leading-[0.82] tracking-[0.02em] text-[var(--hero-poster-accent)] opacity-90">
+              <span className="font-poster-condensed block text-[clamp(3.35rem,17vw,7rem)] leading-[0.82] tracking-[0.02em] text-[var(--hero-poster-wordmark)] opacity-90">
                 SOFTWARE
               </span>
-              <span className="font-poster-condensed block text-[clamp(3.05rem,15.6vw,6.4rem)] leading-[0.82] tracking-[0.02em] text-[var(--hero-poster-accent)] opacity-90">
+              <span className="font-poster-condensed block text-[clamp(3.05rem,15.6vw,6.4rem)] leading-[0.82] tracking-[0.02em] text-[var(--hero-poster-wordmark)] opacity-90">
                 DEVELOPER
               </span>
             </div>
@@ -281,7 +282,7 @@ export function HeroSection() {
               />
             </div>
 
-            <div className="mt-5 grid grid-cols-3 divide-x divide-[var(--hairline-dark)] rounded-2xl border border-[var(--hairline-dark)] bg-[#0b100f] py-2.5 text-center">
+            <div className="mt-5 grid grid-cols-3 divide-x divide-[var(--hairline-dark)] rounded-2xl border border-[var(--hairline-dark)] bg-[var(--bg-card)] py-2.5 text-center">
               <div className="px-2">
                 <div className="font-poster-condensed text-2xl text-[var(--hero-poster-accent)]">
                   0{FEATURED_PROJECTS.length}

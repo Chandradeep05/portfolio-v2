@@ -39,7 +39,7 @@ export function ImageInspectButton({
         type="button"
         onClick={() => setOpen(true)}
         aria-label={`Inspect full resolution: ${title}`}
-        className={`inline-flex shrink-0 items-center gap-1.5 rounded-full border border-[var(--hairline-dark-strong)] bg-[#101716]/90 px-2.5 py-1 font-tech-mono text-[10px] uppercase tracking-[0.12em] text-[var(--ink-light-soft)] backdrop-blur-sm transition-colors hover:border-[var(--accent-mint)] hover:text-[var(--accent-mint)] ${className}`}
+        className={`inline-flex shrink-0 items-center gap-1.5 rounded-full border border-[var(--hairline-dark-strong)] bg-[var(--bg-card-elevated)]/90 px-2.5 py-1 font-tech-mono text-[10px] uppercase tracking-[0.12em] text-[var(--ink-light-soft)] backdrop-blur-sm transition-colors hover:border-[var(--accent-mint)] hover:text-[var(--accent-mint)] ${className}`}
       >
         <Maximize2 className="h-3 w-3 shrink-0" aria-hidden="true" />
         <span>{label}</span>
@@ -54,7 +54,7 @@ export function ImageInspectButton({
           onClick={() => setOpen(false)}
         >
           <div
-            className="flex max-h-[92vh] w-full max-w-6xl flex-col overflow-hidden rounded-[22px] border border-[var(--hairline-dark-strong)] bg-[#0b1110]"
+            className="flex max-h-[92vh] w-full max-w-6xl flex-col overflow-hidden rounded-[22px] border border-[var(--hairline-dark-strong)] bg-[var(--bg-card)]"
             onClick={(e) => e.stopPropagation()}
           >
             <div className="flex flex-wrap items-center justify-between gap-3 border-b border-[var(--hairline-dark)] px-4 py-3 sm:px-5">
@@ -69,7 +69,7 @@ export function ImageInspectButton({
                   href={src}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 rounded-full border border-[var(--hairline-dark-strong)] bg-[#121a19] px-3 py-1 font-tech-mono text-[10px] uppercase tracking-[0.12em] text-[var(--ink-light)] transition-colors hover:border-[var(--accent-mint)] hover:text-[var(--accent-mint)]"
+                  className="inline-flex items-center gap-1.5 rounded-full border border-[var(--hairline-dark-strong)] bg-[var(--bg-card-elevated)] px-3 py-1 font-tech-mono text-[10px] uppercase tracking-[0.12em] text-[var(--ink-light)] transition-colors hover:border-[var(--accent-mint)] hover:text-[var(--accent-mint)]"
                 >
                   <span>Open Raw File</span>
                   <ExternalLink className="h-3 w-3 shrink-0" aria-hidden="true" />
@@ -85,7 +85,7 @@ export function ImageInspectButton({
               </div>
             </div>
 
-            <div className="flex min-h-0 flex-1 items-center justify-center overflow-auto bg-[#050807] p-3 sm:p-5">
+            <div className="flex min-h-0 flex-1 items-center justify-center overflow-auto bg-[var(--bg-media-well)] p-3 sm:p-5">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src={src}

@@ -22,7 +22,7 @@ export function DualArrowCta({
   className = "",
 }: DualArrowCtaProps) {
   const variantStyles = {
-    mint: "bg-[var(--accent-mint)] text-[var(--ink-dark)] border border-transparent hover:bg-[#9ee9d1]",
+    mint: "bg-[var(--btn-primary-bg)] text-[var(--btn-primary-ink)] border border-transparent hover:bg-[var(--btn-primary-hover)]",
     "outline-light":
       "bg-transparent text-[var(--ink-light)] border border-[var(--hairline-dark-strong)] hover:border-[var(--accent-mint)] hover:text-[var(--accent-mint)]",
     "outline-dark":

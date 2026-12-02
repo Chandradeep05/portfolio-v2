@@ -106,7 +106,7 @@ export function ContactSection() {
       className="relative z-10 border-t border-[var(--hairline-dark)] bg-[var(--bg-finale)] px-5 pt-20 pb-12 text-[var(--ink-light)] sm:px-8 lg:pt-28 lg:pb-14"
       style={{
         backgroundImage:
-          "radial-gradient(ellipse 65% 50% at 50% 100%, rgba(13, 46, 39, 0.28) 0%, rgba(5, 7, 7, 0.98) 72%)",
+          "radial-gradient(ellipse 65% 50% at 50% 100%, var(--bg-finale-radial) 0%, var(--bg-finale) 72%)",
       }}
     >
       <div className="mx-auto max-w-[var(--max-width)]">

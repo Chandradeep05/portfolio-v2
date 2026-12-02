@@ -255,7 +255,7 @@ ok.push(`Validated ${JOURNEY_MILESTONES.length} journey milestones aligned to ca
 
 // 4. Experience cards validation (strict 4-card contract, zero Xen-O-Thon / conflation)
 assert(Array.isArray(EXPERIENCE_CARDS) && EXPERIENCE_CARDS.length === 4, `Expected exactly 4 experience cards, found ${EXPERIENCE_CARDS?.length}`);
-const expectedExpIds = ["iic-leadership", "iic-backend", "flyrank-ai", "supanova-labs"];
+const expectedExpIds = ["supanova-labs", "iic-leadership", "iic-backend", "flyrank-ai"];
 assert(
   EXPERIENCE_CARDS.map((c) => c.id).join(",") === expectedExpIds.join(","),
   `Experience card order/ids must be ${expectedExpIds.join(", ")}`
