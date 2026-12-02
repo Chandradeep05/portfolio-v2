@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" fill="none">
+  <defs>
+    <radialGradient id="cap-glow" cx="56%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#19342d" stop-opacity="0.58" />
+      <stop offset="100%" stop-color="#070b0a" stop-opacity="1" />
+    </radialGradient>
+    <marker id="cap-arr-mint" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,1 L9,5 L0,9 Z" fill="#8be0c5" />
+    </marker>
+    <marker id="cap-arr-gold" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,1 L9,5 L0,9 Z" fill="#d4bc94" />
+    </marker>
+  </defs>
+
+  <rect width="1280" height="800" rx="28" fill="url(#cap-glow)" />
+  <rect x="20" y="20" width="1240" height="760" rx="22" stroke="#efe8db" stroke-opacity="0.12" />
+  <line x1="56" y1="92" x2="1224" y2="92" stroke="#efe8db" stroke-opacity="0.12" />
+  <line x1="56" y1="654" x2="1224" y2="654" stroke="#efe8db" stroke-opacity="0.12" />
+
+  <!-- Top Telemetry -->
+  <text x="56" y="68" fill="#d4bc94" font-family="monospace" font-size="14" letter-spacing="2.2">
+    CAPSTONE · DUAL-PLANE STRIPE BILLING LIFECYCLE &amp; DRIFT RECONCILIATION
+  </text>
+  <rect x="928" y="44" width="296" height="34" rx="17" fill="#0d1715" stroke="#8be0c5" stroke-opacity="0.4" />
+  <text x="1076" y="66" text-anchor="middle" fill="#8be0c5" font-family="monospace" font-size="12" letter-spacing="1.4">
+    ILLUSTRATIVE CAPSTONE VISUAL
+  </text>
+
+  <!-- Left Plane: Stripe Webhook & Subscription Sync -->
+  <g transform="translate(56, 134)">
+    <rect width="564" height="486" rx="22" fill="#0b1211" stroke="#d4bc94" stroke-opacity="0.45" />
+    <text x="26" y="38" fill="#d4bc94" font-family="monospace" font-size="12" letter-spacing="1.5">
+      ASYNCHRONOUS BILLING &amp; WEBHOOK PLANE
+    </text>
+
+    <!-- Checkout Session -->
+    <g transform="translate(26, 64)">
+      <rect width="512" height="92" rx="14" fill="#131917" stroke="#efe8db" stroke-opacity="0.16" />
+      <text x="20" y="30" fill="#8be0c5" font-family="monospace" font-size="12">POST /billing/checkout</text>
+      <text x="20" y="58" fill="#efe8db" font-family="sans-serif" font-size="18" font-weight="600">
+        Stripe Test-Mode Checkout Session
+      </text>
+      <text x="20" y="78" fill="#8b9591" font-family="monospace" font-size="12">plan_free → plan_pro upgrade flow</text>
+    </g>
+
+    <path d="M282 156 L282 192" stroke="#d4bc94" stroke-width="2" marker-end="url(#cap-arr-gold)" />
+
+    <!-- Signature Gate -->
+    <g transform="translate(26, 194)">
+      <rect width="512" height="118" rx="14" fill="#17140d" stroke="#d4bc94" stroke-opacity="0.55" />
+      <text x="20" y="30" fill="#d4bc94" font-family="monospace" font-size="12">POST /webhooks/stripe</text>
+      <text x="20" y="58" fill="#efe8db" font-family="sans-serif" font-size="19" font-weight="700">
+        HMAC-SHA256 Verification + Event Dedup
+      </text>
+      <text x="20" y="84" fill="#efe8db" fill-opacity="0.75" font-family="monospace" font-size="12">
+        • Rejects missing/forged signatures (HTTP 400)
+      </text>
+      <text x="20" y="104" fill="#8be0c5" font-family="monospace" font-size="12">
+        • Unique stripe_event_id prevents duplicate replay mutation
+      </text>
+    </g>
+
+    <path d="M282 312 L282 348" stroke="#d4bc94" stroke-width="2" marker-end="url(#cap-arr-gold)" />
+
+    <!-- Subscription Transitions -->
+    <g transform="translate(26, 350)">
+      <rect width="512" height="106" rx="14" fill="#0d1715" stroke="#2c594f" />
+      <text x="20" y="30" fill="#8be0c5" font-family="monospace" font-size="12">ENTITLEMENT SYNC</text>
+      <text x="20" y="58" fill="#efe8db" font-family="monospace" font-size="13">
+        checkout.session.completed  →  plan_pro (10k calls / 1M tok)
+      </text>
+      <text x="20" y="84" fill="#e5a96d" font-family="monospace" font-size="13">
+        customer.subscription.deleted  →  plan_free (1k calls / 100k tok)
+      </text>
+    </g>
+  </g>
+
+  <!-- Right Plane: 7-Table Schema & Drift Reconciliation -->
+  <g transform="translate(660, 134)">
+    <rect width="564" height="278" rx="22" fill="#0b1312" stroke="#8be0c5" stroke-opacity="0.45" />
+    <text x="26" y="38" fill="#8be0c5" font-family="monospace" font-size="12" letter-spacing="1.5">
+      ALEMBIC + SQLALCHEMY 2 RELATIONAL LEDGER (7 TABLES)
+    </text>
+
+    <g transform="translate(26, 60)">
+      <rect width="160" height="82" rx="12" fill="#0f1c19" stroke="#2c594f" />
+      <text x="16" y="30" fill="#8be0c5" font-family="monospace" font-size="12">tenants</text>
+      <text x="16" y="56" fill="#efe8db" font-size="13" font-family="monospace">API key + FK root</text>
+    </g>
+    <g transform="translate(202, 60)">
+      <rect width="160" height="82" rx="12" fill="#0f1c19" stroke="#2c594f" />
+      <text x="16" y="30" fill="#d4bc94" font-family="monospace" font-size="12">subscriptions</text>
+      <text x="16" y="56" fill="#efe8db" font-size="13" font-family="monospace">1:1 tenant plan</text>
+    </g>
+    <g transform="translate(378, 60)">
+      <rect width="160" height="82" rx="12" fill="#0f1c19" stroke="#2c594f" />
+      <text x="16" y="30" fill="#8be0c5" font-family="monospace" font-size="12">stripe_events</text>
+      <text x="16" y="56" fill="#efe8db" font-size="13" font-family="monospace">Dedup audit log</text>
+    </g>
+    <g transform="translate(26, 162)">
+      <rect width="248" height="86" rx="12" fill="#10211d" stroke="#8be0c5" />
+      <text x="16" y="30" fill="#8be0c5" font-family="monospace" font-size="12">usage_events (append-only)</text>
+      <text x="16" y="58" fill="#efe8db" font-size="13" font-family="monospace">Tokens · microdollars · req ID</text>
+    </g>
+    <g transform="translate(290, 162)">
+      <rect width="248" height="86" rx="12" fill="#10211d" stroke="#d4bc94" stroke-opacity="0.6" />
+      <text x="16" y="30" fill="#d4bc94" font-family="monospace" font-size="12">usage_rollup (FOR UPDATE)</text>
+      <text x="16" y="58" fill="#efe8db" font-size="13" font-family="monospace">(tenant_id, period) lock</text>
+    </g>
+  </g>
+
+  <!-- Reconciliation Worker Card -->
+  <g transform="translate(660, 434)">
+    <rect width="564" height="186" rx="22" fill="#0b1211" stroke="#efe8db" stroke-opacity="0.2" />
+    <text x="26" y="38" fill="#8be0c5" font-family="monospace" font-size="12" letter-spacing="1.5">
+      OFFLINE LEDGER RECONCILIATION WORKER
+    </text>
+    <text x="26" y="74" fill="#efe8db" font-family="sans-serif" font-size="22" font-weight="700">
+      ReconciliationJob Drift Detection &amp; Healing
+    </text>
+    <text x="26" y="108" fill="#efe8db" fill-opacity="0.76" font-family="monospace" font-size="13">
+      • Re-aggregates immutable usage_events vs mutable usage_rollup
+    </text>
+    <text x="26" y="134" fill="#efe8db" fill-opacity="0.76" font-family="monospace" font-size="13">
+      • Repairs drift automatically without downtime (CLI + test fixtures)
+    </text>
+    <text x="26" y="162" fill="#d4bc94" font-family="monospace" font-size="12">
+      ✓ 15 / 15 stranger-run audit + Docker Compose Postgres 16 ready
+    </text>
+  </g>
+
+  <!-- Connection Arrow Left -> Right -->
+  <path d="M620 400 L660 274" stroke="#d4bc94" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#cap-arr-gold)" />
+
+  <!-- Bottom Repo Tag -->
+  <text x="56" y="700" fill="#d4bc94" font-family="monospace" font-size="14">
+    REPOSITORY: github.com/Chandradeep05/flyrank-capstone-metering-billing
+  </text>
+  <text x="56" y="730" fill="#8b9591" font-family="monospace" font-size="13">
+    FastAPI · PostgreSQL 16 · SQLAlchemy 2 · Alembic · Stripe Webhooks · Docker
+  </text>
+</svg>

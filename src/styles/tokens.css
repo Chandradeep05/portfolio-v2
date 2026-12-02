@@ -1,0 +1,41 @@
+:root {
+  /* ── Surfaces ── */
+  --bg-obsidian: #070909;
+  --bg-emerald-glow: #0b211e;
+  --bg-slate: #101615;
+  --bg-slate-elevated: #151d1b;
+  --bg-paper: #f2ede4;
+  --bg-paper-soft: #eae3d7;
+  --bg-finale: #050707;
+
+  /* ── Ink ── */
+  --ink-light: #efe8db;
+  --ink-light-soft: rgba(239, 232, 219, 0.72);
+  --ink-dark: #111414;
+  --ink-dark-soft: rgba(17, 20, 20, 0.74);
+  --ink-muted-dark: #8b9591;
+  --ink-muted-light: #59605d;
+
+  /* ── Accents & Hairlines ── */
+  --accent-mint: #8be0c5;
+  --accent-mint-deep: #153e35;
+  --accent-gold: #d4bc94;
+  --accent-amber: #e5a96d;
+  --hairline-dark: rgba(239, 232, 219, 0.13);
+  --hairline-dark-strong: rgba(239, 232, 219, 0.24);
+  --hairline-light: rgba(17, 20, 20, 0.13);
+  --hairline-light-strong: rgba(17, 20, 20, 0.24);
+
+  /* ── Motion (Zoox Master Deceleration Curve) ── */
+  --ease-master: cubic-bezier(0.2, 0, 0, 1);
+  --dur-fast: 0.334s;
+  --dur-med: 0.5s;
+  --dur-slow: 0.75s;
+
+  /* ── Geometry ── */
+  --radius-media: 28px;
+  --radius-card: 22px;
+  --radius-cap: 44px;
+  --radius-pill: 18px;
+  --max-width: 1360px;
+}

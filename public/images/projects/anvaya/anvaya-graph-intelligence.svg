@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" fill="none">
+  <defs>
+    <radialGradient id="anv-glow" cx="50%" cy="38%" r="58%">
+      <stop offset="0%" stop-color="#133d34" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#070b0a" stop-opacity="1" />
+    </radialGradient>
+    <marker id="anv-arr-mint" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,1 L9,5 L0,9 Z" fill="#8be0c5" />
+    </marker>
+    <marker id="anv-arr-gold" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,1 L9,5 L0,9 Z" fill="#d4bc94" />
+    </marker>
+    <marker id="anv-arr-muted" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,1 L9,5 L0,9 Z" fill="#7c8f8a" />
+    </marker>
+  </defs>
+
+  <rect width="1280" height="800" rx="28" fill="url(#anv-glow)" />
+  <rect x="20" y="20" width="1240" height="760" rx="22" stroke="#efe8db" stroke-opacity="0.12" />
+
+  <!-- Subtle Blueprint Grid -->
+  <g stroke="#efe8db" stroke-opacity="0.04" stroke-width="1">
+    <line x1="20" y1="160" x2="1260" y2="160" />
+    <line x1="20" y1="320" x2="1260" y2="320" />
+    <line x1="20" y1="480" x2="1260" y2="480" />
+    <line x1="20" y1="640" x2="1260" y2="640" />
+    <line x1="340" y1="90" x2="340" y2="730" />
+    <line x1="760" y1="90" x2="760" y2="730" />
+  </g>
+
+  <!-- Header Telemetry -->
+  <text x="56" y="68" fill="#8be0c5" font-family="monospace" font-size="14" letter-spacing="2.4">
+    ANVAYA · FALKORDB PROPERTY GRAPH &amp; EVIDENCEVERIFIER ARCHITECTURE
+  </text>
+  <rect x="928" y="44" width="296" height="34" rx="17" fill="#0d1715" stroke="#d4bc94" stroke-opacity="0.4" />
+  <text x="1076" y="66" text-anchor="middle" fill="#d4bc94" font-family="monospace" font-size="12" letter-spacing="1.4">
+    ILLUSTRATIVE SYSTEM VISUAL
+  </text>
+  <line x1="56" y1="92" x2="1224" y2="92" stroke="#efe8db" stroke-opacity="0.12" />
+
+  <!-- Column Headers -->
+  <text x="56" y="132" fill="#8b9591" font-family="monospace" font-size="12" letter-spacing="1.6">01 · GIT LINEAGE INGESTION</text>
+  <text x="372" y="132" fill="#8be0c5" font-family="monospace" font-size="12" letter-spacing="1.6">02 · OPENCYPHER TOPOLOGY</text>
+  <text x="792" y="132" fill="#d4bc94" font-family="monospace" font-size="12" letter-spacing="1.6">03 · VERIFIER &amp; CONSTRAINT MEMORY</text>
+
+  <!-- Step 01: Ingestion -->
+  <g transform="translate(56, 178)">
+    <rect width="248" height="160" rx="18" fill="#0b1312" stroke="#efe8db" stroke-opacity="0.18" />
+    <text x="22" y="34" fill="#8be0c5" font-family="monospace" font-size="12">GIT --NUMSTAT</text>
+    <text x="22" y="66" fill="#efe8db" font-family="sans-serif" font-size="22" font-weight="700">Commit Extractor</text>
+    <text x="22" y="96" fill="#efe8db" fill-opacity="0.7" font-family="monospace" font-size="13">• Bounded history window</text>
+    <text x="22" y="118" fill="#efe8db" fill-opacity="0.7" font-family="monospace" font-size="13">• Compound {repo, path}</text>
+    <text x="22" y="140" fill="#efe8db" fill-opacity="0.7" font-family="monospace" font-size="13">• Co-change pair weights</text>
+  </g>
+
+  <g transform="translate(56, 384)">
+    <rect width="248" height="160" rx="18" fill="#0b1312" stroke="#efe8db" stroke-opacity="0.18" />
+    <text x="22" y="34" fill="#d4bc94" font-family="monospace" font-size="12">QUERY ENGINE</text>
+    <text x="22" y="66" fill="#efe8db" font-family="sans-serif" font-size="22" font-weight="700">Impact &amp; Reviewers</text>
+    <text x="22" y="96" fill="#efe8db" fill-opacity="0.7" font-family="monospace" font-size="13">• Blast radius traversal</text>
+    <text x="22" y="118" fill="#efe8db" fill-opacity="0.7" font-family="monospace" font-size="13">• Contributor expertise</text>
+    <text x="22" y="140" fill="#efe8db" fill-opacity="0.7" font-family="monospace" font-size="13">• Bounded Context Pkg</text>
+  </g>
+
+  <!-- Arrows Step 01 -> 02 -->
+  <path d="M304 258 L372 258" stroke="#8be0c5" stroke-width="2" marker-end="url(#anv-arr-mint)" />
+  <path d="M304 464 L372 464" stroke="#8be0c5" stroke-width="2" marker-end="url(#anv-arr-mint)" />
+
+  <!-- Step 02: Property Graph Panel -->
+  <rect x="374" y="160" width="366" height="440" rx="22" fill="#091110" stroke="#8be0c5" stroke-opacity="0.45" />
+  <text x="398" y="192" fill="#8be0c5" font-family="monospace" font-size="12">FALKORDB PROPERTY GRAPH</text>
+
+  <!-- Graph Edges inside Topology -->
+  <path d="M460 286 L610 246" stroke="#8be0c5" stroke-width="2" marker-end="url(#anv-arr-mint)" />
+  <path d="M460 318 L610 388" stroke="#7c8f8a" stroke-width="1.8" marker-end="url(#anv-arr-muted)" />
+  <path d="M645 278 L645 368" stroke="#d4bc94" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#anv-arr-gold)" />
+  <path d="M474 484 L474 340" stroke="#8be0c5" stroke-width="2" marker-end="url(#anv-arr-mint)" />
+
+  <text x="518" y="252" fill="#8be0c5" font-family="monospace" font-size="11">TOUCHES</text>
+  <text x="526" y="344" fill="#d4bc94" font-family="monospace" font-size="11">CO_CHANGES</text>
+  <text x="486" y="424" fill="#8be0c5" font-family="monospace" font-size="11">AUTHORED</text>
+
+  <!-- Commit Node -->
+  <g transform="translate(398, 256)">
+    <rect width="128" height="82" rx="14" fill="#10211d" stroke="#8be0c5" />
+    <text x="16" y="28" fill="#8be0c5" font-family="monospace" font-size="11">:Commit</text>
+    <text x="16" y="54" fill="#efe8db" font-family="monospace" font-size="16" font-weight="700">SHA Lineage</text>
+  </g>
+
+  <!-- File Node 1 -->
+  <g transform="translate(572, 206)">
+    <rect width="144" height="72" rx="14" fill="#0e1b18" stroke="#2c594f" />
+    <text x="16" y="26" fill="#8be0c5" font-family="monospace" font-size="11">:File {repo,path}</text>
+    <text x="16" y="50" fill="#efe8db" font-family="monospace" font-size="14" font-weight="600">Target Module</text>
+  </g>
+
+  <!-- File Node 2 -->
+  <g transform="translate(572, 370)">
+    <rect width="144" height="72" rx="14" fill="#0d1514" stroke="#2a3c39" />
+    <text x="16" y="26" fill="#d4bc94" font-family="monospace" font-size="11">:File · Blast</text>
+    <text x="16" y="50" fill="#efe8db" font-family="monospace" font-size="14" font-weight="600">Coupled Unit</text>
+  </g>
+
+  <!-- Person Node -->
+  <g transform="translate(410, 484)">
+    <rect width="148" height="78" rx="14" fill="#101817" stroke="#d4bc94" stroke-opacity="0.65" />
+    <text x="16" y="28" fill="#d4bc94" font-family="monospace" font-size="11">:Person</text>
+    <text x="16" y="52" fill="#efe8db" font-family="monospace" font-size="15" font-weight="600">Contributor</text>
+  </g>
+
+  <!-- Arrow Topology -> EvidenceVerifier -->
+  <path d="M740 318 L792 318" stroke="#8be0c5" stroke-width="2.4" marker-end="url(#anv-arr-mint)" />
+
+  <!-- Step 03: EvidenceVerifier + Persistent Constraint -->
+  <g transform="translate(792, 178)">
+    <rect width="432" height="226" rx="20" fill="#10211d" stroke="#8be0c5" stroke-width="1.8" />
+    <text x="24" y="36" fill="#8be0c5" font-family="monospace" font-size="12" letter-spacing="1.4">FAIL-CLOSED TRUST BOUNDARY</text>
+    <text x="24" y="72" fill="#efe8db" font-family="sans-serif" font-size="25" font-weight="700">EvidenceVerifier Gate</text>
+    <text x="24" y="106" fill="#efe8db" fill-opacity="0.78" font-family="sans-serif" font-size="15">
+      Rejects any claim lacking verified FalkorDB evidence_ids
+    </text>
+    <g transform="translate(24, 130)">
+      <rect width="120" height="32" rx="8" fill="#091210" stroke="#e5a96d" stroke-opacity="0.55" />
+      <text x="60" y="21" text-anchor="middle" fill="#e5a96d" font-family="monospace" font-size="12">NO_PATH</text>
+      <rect x="132" width="136" height="32" rx="8" fill="#091210" stroke="#e5a96d" stroke-opacity="0.55" />
+      <text x="200" y="21" text-anchor="middle" fill="#e5a96d" font-family="monospace" font-size="12">LOW_EVIDENCE</text>
+      <rect x="280" width="112" height="32" rx="8" fill="#091210" stroke="#e5a96d" stroke-opacity="0.55" />
+      <text x="336" y="21" text-anchor="middle" fill="#e5a96d" font-family="monospace" font-size="12">STALE_DATA</text>
+    </g>
+    <text x="24" y="196" fill="#8be0c5" font-family="monospace" font-size="12">
+      ✓ TemplateProvider default deterministic narration
+    </text>
+  </g>
+
+  <g transform="translate(792, 434)">
+    <rect width="432" height="166" rx="20" fill="#17130b" stroke="#d4bc94" stroke-opacity="0.55" />
+    <text x="24" y="36" fill="#d4bc94" font-family="monospace" font-size="12">PERSISTENT GRAPH MEMORY</text>
+    <text x="24" y="70" fill="#efe8db" font-family="sans-serif" font-size="22" font-weight="700">Human Governance Lifecycle</text>
+    <text x="24" y="102" fill="#efe8db" fill-opacity="0.78" font-family="monospace" font-size="13">
+      (:Action)-[:RESULTED_IN]-&gt;(:Outcome | :Constraint)
+    </text>
+    <text x="24" y="132" fill="#d4bc94" font-family="sans-serif" font-size="14">
+      Alters future reviewer routing across sessions after rejection
+    </text>
+  </g>
+
+  <!-- Constraint feedback arrow -->
+  <path d="M792 522 L560 522" stroke="#d4bc94" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#anv-arr-gold)" />
+
+  <!-- Bottom Footer Strip -->
+  <line x1="56" y1="654" x2="1224" y2="654" stroke="#efe8db" stroke-opacity="0.12" />
+  <text x="56" y="700" fill="#8be0c5" font-family="monospace" font-size="14">
+    REPOSITORY: github.com/Chandradeep05/astra-graph
+  </text>
+  <text x="56" y="730" fill="#8b9591" font-family="monospace" font-size="13">
+    FastAPI · FalkorDB · OpenCypher · Pydantic v2 · Cytoscape.js · Pytest
+  </text>
+</svg>
